@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+requests
+pyjwt
+pycryptodome
+protobuf==5.27.2
+protobuf-decoder
